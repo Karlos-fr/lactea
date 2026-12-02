@@ -853,6 +853,17 @@ class VisualizerActivity : Activity(), LacteaRenderer.Listener, NowPlaying.Liste
         osd.show(getString(if (b.contains(e.key)) R.string.osd_playlist_added else R.string.osd_playlist_removed, e.name, ambianceName(b)))
     }
 
+    /**
+     * "Back to all presets", on the screen of the ambiance or playlist in use: the preset playing goes on,
+     * the next ones come from all the presets.
+     */
+    private fun stopAmbianceItem(id: String): MenuItem? =
+        if (settings.activeAmbianceId != id) null
+        else MenuItem.Button(getString(R.string.btn_ambiance_stop)) {
+            settings.activeAmbianceId = ""
+            osd.show(getString(R.string.osd_ambiance, getString(R.string.ambiance_all)))
+        }
+
     /** A playlist: presets chosen by hand, played in their order or shuffled. */
     private fun playlistScreen(id: String): MenuScreen = MenuScreen("playlist:$id", getString(R.string.playlist_edit_title), getString(R.string.playlist_edit_subtitle)) {
         val a = settings.ambiances.firstOrNull { it.id == id } ?: return@MenuScreen emptyList()
@@ -868,6 +879,7 @@ class VisualizerActivity : Activity(), LacteaRenderer.Listener, NowPlaying.Liste
                 renderer.post { renderer.next() }
                 osd.show(getString(R.string.osd_ambiance, ambianceName(a)))
             },
+        ) + listOfNotNull(stopAmbianceItem(id)) + listOf<MenuItem>(
             MenuItem.Toggle(getString(R.string.opt_playlist_shuffle), { a.shuffle }, { settings.saveAmbiance(a.copy(shuffle = it)) }),
             // Puts this playlist in use (without changing the preset) and opens the browser, where 🔵 adds.
             MenuItem.Button(getString(R.string.btn_playlist_add)) {
@@ -923,6 +935,7 @@ class VisualizerActivity : Activity(), LacteaRenderer.Listener, NowPlaying.Liste
                 renderer.post { renderer.next() }
                 osd.show(getString(R.string.osd_ambiance, ambianceName(a)))
             },
+        ) + listOfNotNull(stopAmbianceItem(id)) + listOf<MenuItem>(
             MenuItem.Choice(getString(R.string.opt_min_fps),
                 fpsChoices.map { if (it == 0) getString(R.string.min_fps_any) else getString(R.string.ambiance_min_fps, it) },
                 { fpsChoices.indexOf(a.minFps).coerceAtLeast(0) },

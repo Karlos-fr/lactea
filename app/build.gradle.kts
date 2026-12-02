@@ -18,8 +18,8 @@ android {
         applicationId = "fr.lactea"
         minSdk = 26
         targetSdk = 34
-        versionCode = 100
-        versionName = "1.0.0"
+        versionCode = 110
+        versionName = "1.1.0"
 
         ndk {
             // 32-bit for TVs like the Sony BRAVIA AE2 (32-bit userspace), 64-bit for the others.

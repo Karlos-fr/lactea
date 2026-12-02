@@ -304,6 +304,7 @@
     <string name="ambiance_edit_subtitle">Only presets matching every criterion play. No category ticked = all of them.</string>
     <string name="ambiance_presets">Presets</string>
     <string name="btn_ambiance_use">Use this ambiance</string>
+    <string name="btn_ambiance_stop">Back to all presets</string>
     <string name="ambiance_in_use">in use ✓</string>
     <string name="opt_min_fps">Minimum FPS (720p)</string>
     <string name="min_fps_any">none</string>

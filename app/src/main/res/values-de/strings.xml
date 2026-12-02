@@ -299,6 +299,7 @@
     <string name="ambiance_edit_subtitle">Nur Presets, die alle Kriterien erfüllen, laufen. Keine Kategorie gewählt = alle.</string>
     <string name="ambiance_presets">Presets</string>
     <string name="btn_ambiance_use">Diese Stimmung verwenden</string>
+    <string name="btn_ambiance_stop">Zurück zu allen Presets</string>
     <string name="ambiance_in_use">aktiv ✓</string>
     <string name="opt_min_fps">Mindest-FPS (720p)</string>
     <string name="min_fps_any">keine</string>

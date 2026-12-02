@@ -4,7 +4,10 @@ All notable changes to Lactea are listed here, newest first.
 
 ## [Unreleased]
 
-Faster start-up and an APK without presets: every preset now comes from a pack the user chooses.
+## [1.1.0] — 2026-12-02
+
+Faster start-up, presets in packs the user chooses, ambiances and playlists, previews and flash
+tags for every preset, and a web remote for phones and computers.
 
 ### Added
 
@@ -36,6 +39,8 @@ Faster start-up and an APK without presets: every preset now comes from a pack t
   preset of the playlist in use, which also has a list of its own there; each preset of a playlist
   can be played, moved up or down, or removed. A remote action (no key by default) adds or removes
   the preset playing.
+- "Back to all presets" on the screen of the ambiance or playlist in use: the preset playing goes
+  on, the next ones come from all the presets.
 - New preset "Lactea - Spectre" (Lactea pack): Winamp's spectrum analyser, identical to the original
   (classic skin, default settings): same FFT equalisation, 19 bands over 75 columns, bars falling
   12/16 px per frame, peaks falling faster and faster, the 76 x 16 pixel grid with its dotted
@@ -155,4 +160,6 @@ With these fixes, all 9,857 presets of the collection load, instead of 9,790.
   ([projectm-eval#23](https://github.com/projectM-visualizer/projectm-eval/issues/23)).
 - Tested on one TV (Sony BRAVIA, Google TV); the 64-bit version is not tested on a real device yet.
 
+[Unreleased]: https://github.com/Karlos-fr/lactea/compare/v1.1.0...HEAD
+[1.1.0]: https://github.com/Karlos-fr/lactea/releases/tag/v1.1.0
 [1.0.0]: https://github.com/Karlos-fr/lactea/releases/tag/v1.0.0

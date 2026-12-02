@@ -299,6 +299,7 @@
     <string name="ambiance_edit_subtitle">Vengono riprodotti solo i preset che soddisfano tutti i criteri. Nessuna categoria scelta = tutte.</string>
     <string name="ambiance_presets">Preset</string>
     <string name="btn_ambiance_use">Usa questa atmosfera</string>
+    <string name="btn_ambiance_stop">Torna a tutti i preset</string>
     <string name="ambiance_in_use">in uso ✓</string>
     <string name="opt_min_fps">FPS minimi (720p)</string>
     <string name="min_fps_any">nessuno</string>

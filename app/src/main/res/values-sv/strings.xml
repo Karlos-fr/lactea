@@ -299,6 +299,7 @@
     <string name="ambiance_edit_subtitle">Bara presets som uppfyller alla kriterier spelas. Ingen kategori vald = alla.</string>
     <string name="ambiance_presets">Presets</string>
     <string name="btn_ambiance_use">Använd den här stämningen</string>
+    <string name="btn_ambiance_stop">Tillbaka till alla presets</string>
     <string name="ambiance_in_use">aktiv ✓</string>
     <string name="opt_min_fps">Minsta FPS (720p)</string>
     <string name="min_fps_any">ingen</string>

@@ -297,6 +297,7 @@
     <string name="ambiance_edit_subtitle">Seuls les presets qui remplissent tous les critères sont joués. Aucune catégorie cochée = toutes.</string>
     <string name="ambiance_presets">Presets</string>
     <string name="btn_ambiance_use">Utiliser cette ambiance</string>
+    <string name="btn_ambiance_stop">Revenir à tous les presets</string>
     <string name="ambiance_in_use">en cours ✓</string>
     <string name="opt_min_fps">FPS minimum (720p)</string>
     <string name="min_fps_any">aucun</string>

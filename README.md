@@ -28,7 +28,7 @@ It is built on [projectM](https://github.com/projectM-visualizer/projectm), the 
 reimplementation of MilkDrop, and plays the original MilkDrop presets: almost **10,000
 visualizations** made by the MilkDrop community over twenty years.
 
-Current version: **1.0.0** — [download the APK](https://github.com/Karlos-fr/lactea/releases/latest) · [what's new](CHANGELOG.md).
+Current version: **1.1.0** — [download the APK](https://github.com/Karlos-fr/lactea/releases/latest) · [what's new](CHANGELOG.md).
 
 ## Features
 
